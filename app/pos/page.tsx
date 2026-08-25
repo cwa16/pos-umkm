@@ -21,6 +21,7 @@ interface Product {
   name: string;
   price: number;
   stock: number;
+  image_url?: string;
 }
 
 export default function POSPage() {

@@ -63,7 +63,7 @@ export default function ReportsPage() {
     if (error) {
       console.error("Error fetching transactions:", error);
     } else {
-      setTransactions((data as Transaction[] | null) || []);
+      setTransactions((data as any) || []);
     }
     setIsLoading(false);
   };

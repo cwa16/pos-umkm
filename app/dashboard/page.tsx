@@ -246,8 +246,8 @@ export default function DashboardPage() {
                 tickFormatter={(value) => `Rp ${value / 1000}k`}
               />
               <Tooltip
-                formatter={(value: number) => [
-                  `Rp ${value.toLocaleString("id-ID")}`,
+                formatter={(value: any) => [
+                  `Rp ${Number(value).toLocaleString("id-ID")}`,
                   "Penjualan",
                 ]}
                 contentStyle={{
